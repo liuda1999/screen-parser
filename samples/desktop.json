@@ -1,0 +1,550 @@
+{
+  "image": {
+    "path": "samples/test_desktop.png",
+    "width": 1920,
+    "height": 1080
+  },
+  "stats": {
+    "regions": 3,
+    "elements": 31,
+    "ocr_texts": 25,
+    "timing_ms": {
+      "detect": 41,
+      "ocr": 1095,
+      "assemble": 5,
+      "total": 1142
+    }
+  },
+  "regions": [
+    {
+      "id": "R1",
+      "label": "任务栏",
+      "bbox": [
+        0,
+        1031,
+        1920,
+        1080
+      ],
+      "elements": [
+        "E1",
+        "E2",
+        "E3",
+        "E4",
+        "E5",
+        "E6",
+        "E7",
+        "E8"
+      ]
+    },
+    {
+      "id": "R2",
+      "label": "窗口 文件资源管理器-项目文档",
+      "bbox": [
+        880,
+        150,
+        1761,
+        801
+      ],
+      "elements": [
+        "E9",
+        "E10",
+        "E11",
+        "E12",
+        "E13",
+        "E14",
+        "E15",
+        "E16",
+        "E17"
+      ]
+    },
+    {
+      "id": "R3",
+      "label": "桌面图标区",
+      "bbox": [
+        49,
+        56,
+        221,
+        705
+      ],
+      "elements": [
+        "E18",
+        "E19",
+        "E20",
+        "E21",
+        "E22",
+        "E23",
+        "E24",
+        "E25",
+        "E26",
+        "E27",
+        "E28",
+        "E29",
+        "E30",
+        "E31"
+      ]
+    }
+  ],
+  "elements": [
+    {
+      "id": "E1",
+      "region": "R1",
+      "type": "taskbar_app",
+      "bbox": [
+        18,
+        1031,
+        51,
+        1080
+      ]
+    },
+    {
+      "id": "E2",
+      "region": "R1",
+      "type": "taskbar_app",
+      "bbox": [
+        72,
+        1031,
+        105,
+        1073
+      ]
+    },
+    {
+      "id": "E3",
+      "region": "R1",
+      "type": "taskbar_app",
+      "bbox": [
+        126,
+        1031,
+        159,
+        1073
+      ]
+    },
+    {
+      "id": "E4",
+      "region": "R1",
+      "type": "taskbar_app",
+      "bbox": [
+        180,
+        1031,
+        213,
+        1073
+      ]
+    },
+    {
+      "id": "E5",
+      "region": "R1",
+      "type": "taskbar_app",
+      "bbox": [
+        234,
+        1040,
+        267,
+        1073
+      ]
+    },
+    {
+      "id": "E6",
+      "region": "R1",
+      "type": "taskbar_app",
+      "bbox": [
+        288,
+        1040,
+        321,
+        1073
+      ]
+    },
+    {
+      "id": "E7",
+      "region": "R1",
+      "type": "text",
+      "bbox": [
+        1728,
+        1040,
+        1764,
+        1055
+      ],
+      "text": "06:50",
+      "score": 0.7
+    },
+    {
+      "id": "E8",
+      "region": "R1",
+      "type": "text",
+      "bbox": [
+        1727,
+        1057,
+        1792,
+        1074
+      ],
+      "text": "2026/12/9",
+      "score": 0.887
+    },
+    {
+      "id": "E9",
+      "region": "R2",
+      "type": "text",
+      "bbox": [
+        895,
+        164,
+        1076,
+        181
+      ],
+      "text": "文件资源管理器-项目文档",
+      "score": 0.862
+    },
+    {
+      "id": "E10",
+      "region": "R2",
+      "type": "text",
+      "bbox": [
+        1094,
+        206,
+        1125,
+        225
+      ],
+      "text": "名称",
+      "score": 0.666
+    },
+    {
+      "id": "E11",
+      "region": "R2",
+      "type": "text",
+      "bbox": [
+        930,
+        220,
+        981,
+        241
+      ],
+      "text": "此电脑",
+      "score": 0.746
+    },
+    {
+      "id": "E12",
+      "region": "R2",
+      "type": "text",
+      "bbox": [
+        930,
+        255,
+        996,
+        276
+      ],
+      "text": "项目文档",
+      "score": 0.779
+    },
+    {
+      "id": "E13",
+      "region": "R2",
+      "type": "text",
+      "bbox": [
+        1095,
+        271,
+        1177,
+        288
+      ],
+      "text": "最近修改时间",
+      "score": 0.787
+    },
+    {
+      "id": "E14",
+      "region": "R2",
+      "type": "text",
+      "bbox": [
+        930,
+        289,
+        1032,
+        309
+      ],
+      "text": "报表2026.xlsx",
+      "score": 0.823
+    },
+    {
+      "id": "E15",
+      "region": "R2",
+      "type": "text",
+      "bbox": [
+        929,
+        322,
+        1036,
+        344
+      ],
+      "text": "会议记录.docx",
+      "score": 0.832
+    },
+    {
+      "id": "E16",
+      "region": "R2",
+      "type": "text",
+      "bbox": [
+        930,
+        357,
+        1022,
+        377
+      ],
+      "text": "客户名单.csv",
+      "score": 0.789
+    },
+    {
+      "id": "E17",
+      "region": "R2",
+      "type": "text",
+      "bbox": [
+        1093,
+        349,
+        1125,
+        368
+      ],
+      "text": "类型",
+      "score": 0.611
+    },
+    {
+      "id": "E18",
+      "region": "R3",
+      "type": "desktop_icon",
+      "bbox": [
+        154,
+        56,
+        199,
+        101
+      ],
+      "name": "预算表.xlsx",
+      "label_bbox": [
+        140,
+        104,
+        213,
+        128
+      ]
+    },
+    {
+      "id": "E19",
+      "region": "R3",
+      "type": "desktop_icon",
+      "bbox": [
+        50,
+        58,
+        95,
+        103
+      ],
+      "name": "此电脑",
+      "label_bbox": [
+        50,
+        106,
+        96,
+        127
+      ]
+    },
+    {
+      "id": "E20",
+      "region": "R3",
+      "type": "desktop_icon",
+      "bbox": [
+        154,
+        152,
+        199,
+        197
+      ],
+      "name": "设计稿.psd",
+      "label_bbox": [
+        141,
+        200,
+        212,
+        225
+      ]
+    },
+    {
+      "id": "E21",
+      "region": "R3",
+      "type": "desktop_icon",
+      "bbox": [
+        49,
+        154,
+        95,
+        200
+      ],
+      "name": "回收站",
+      "label_bbox": [
+        51,
+        203,
+        96,
+        221
+      ]
+    },
+    {
+      "id": "E22",
+      "region": "R3",
+      "type": "desktop_icon",
+      "bbox": [
+        49,
+        250,
+        96,
+        297
+      ],
+      "name": "项目文档",
+      "label_bbox": [
+        44,
+        300,
+        101,
+        318
+      ]
+    },
+    {
+      "id": "E23",
+      "region": "R3",
+      "type": "desktop_icon",
+      "bbox": [
+        153,
+        250,
+        199,
+        296
+      ],
+      "name": "培训视频.mp4",
+      "label_bbox": [
+        132,
+        299,
+        221,
+        319
+      ]
+    },
+    {
+      "id": "E24",
+      "region": "R3",
+      "type": "desktop_icon",
+      "bbox": [
+        49,
+        346,
+        96,
+        393
+      ],
+      "name": "报表2026.xlsx",
+      "label_bbox": [
+        29,
+        396,
+        116,
+        413
+      ]
+    },
+    {
+      "id": "E25",
+      "region": "R3",
+      "type": "desktop_icon",
+      "bbox": [
+        153,
+        346,
+        200,
+        393
+      ],
+      "name": "常用工具",
+      "label_bbox": [
+        149,
+        396,
+        205,
+        414
+      ]
+    },
+    {
+      "id": "E26",
+      "region": "R3",
+      "type": "desktop_icon",
+      "bbox": [
+        49,
+        442,
+        96,
+        489
+      ],
+      "name": "会议记录.docx",
+      "label_bbox": [
+        30,
+        492,
+        117,
+        509
+      ]
+    },
+    {
+      "id": "E27",
+      "region": "R3",
+      "type": "desktop_icon",
+      "bbox": [
+        153,
+        442,
+        199,
+        488
+      ],
+      "name": "备份",
+      "label_bbox": [
+        161,
+        491,
+        191,
+        510
+      ]
+    },
+    {
+      "id": "E28",
+      "region": "R3",
+      "type": "desktop_icon",
+      "bbox": [
+        50,
+        536,
+        95,
+        581
+      ],
+      "name": "产品原型.fig",
+      "label_bbox": [
+        34,
+        584,
+        112,
+        608
+      ]
+    },
+    {
+      "id": "E29",
+      "region": "R3",
+      "type": "desktop_icon",
+      "bbox": [
+        154,
+        537,
+        199,
+        582
+      ],
+      "name": "演示文稿.pptx",
+      "label_bbox": [
+        132,
+        585,
+        221,
+        609
+      ]
+    },
+    {
+      "id": "E30",
+      "region": "R3",
+      "type": "desktop_icon",
+      "bbox": [
+        154,
+        633,
+        199,
+        678
+      ],
+      "name": "发票.pdf",
+      "label_bbox": [
+        148,
+        681,
+        206,
+        705
+      ]
+    },
+    {
+      "id": "E31",
+      "region": "R3",
+      "type": "desktop_icon",
+      "bbox": [
+        50,
+        634,
+        95,
+        679
+      ],
+      "name": "客户名单.csV",
+      "label_bbox": [
+        32,
+        682,
+        113,
+        704
+      ]
+    }
+  ]
+}

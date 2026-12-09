@@ -1,0 +1,21 @@
+第三方素材与依赖声明
+====================
+
+本文件说明不在 MIT 授权范围内的部分。代码本身见 LICENSE。
+
+1. 测试与示例截图
+------------------
+tests/data/ 与 samples/ 下的图片来自公开渠道，仅作为测试夹具与文档示例，
+版权归各自所有者，不随 MIT 授权，请勿单独再分发。
+
+2. 运行时依赖
+-------------
+RapidOCR        Apache-2.0    OCR 引擎（ONNXRuntime CPU 推理）
+OpenCV          Apache-2.0    图像处理
+Pillow          HPND          图像编解码
+NumPy           BSD-3-Clause  数值计算
+
+3. 字体
+-------
+程序在绘制标注图时会查找系统字体（Windows 微软雅黑 / macOS 苹方 /
+Linux Noto CJK），字体本身不随本仓库分发；找不到时退回 PIL 默认字体。

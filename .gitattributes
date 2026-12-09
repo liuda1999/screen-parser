@@ -1,0 +1,14 @@
+# 统一换行，避免 Windows 提交 / Linux CI 校验出现 CRLF 差异
+* text=auto eol=lf
+
+# 二进制素材不做换行转换
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.webp binary
+*.npy binary
+*.ico binary
+
+# 供 Windows 直接运行的脚本保留 CRLF
+*.ps1 text eol=crlf
+*.bat text eol=crlf
